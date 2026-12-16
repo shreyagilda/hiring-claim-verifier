@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+trafilatura
+pydantic>=2
+sqlalchemy>=2
+psycopg[binary]
+sentence-transformers
+pytest

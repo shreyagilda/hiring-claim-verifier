@@ -1,0 +1,141 @@
+[
+ {
+  "id": 1,
+  "tag": "easy",
+  "truth": "supported",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://alpha.com/careers/sap",
+    "is_official": true,
+    "job_title": "SAP Consultant",
+    "is_open": true,
+    "posted_date": "2026-12-01",
+    "checked_at": "2026-12-12",
+    "match_score": 0.95
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 2,
+  "tag": "easy",
+  "truth": "contradicted",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://beta.com/careers/sap",
+    "is_official": true,
+    "job_title": "SAP Consultant",
+    "is_open": false,
+    "checked_at": "2026-12-12",
+    "match_score": 0.95
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 3,
+  "tag": "third_party",
+  "truth": "needs_review",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://linkedin.com/jobs/1",
+    "is_official": false,
+    "job_title": "SAP Consultant",
+    "is_open": true,
+    "checked_at": "2026-12-12",
+    "match_score": 0.95
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 4,
+  "tag": "ghost_job",
+  "truth": "needs_review",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://delta.com/jobs/9",
+    "is_official": true,
+    "job_title": "SAP Consultant",
+    "is_open": true,
+    "posted_date": "2026-05-01",
+    "checked_at": "2026-12-12",
+    "match_score": 0.95
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 5,
+  "tag": "similar_title",
+  "truth": "needs_review",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://eps.com/jobs/3",
+    "is_official": true,
+    "job_title": "SAP Basis Administrator",
+    "is_open": true,
+    "posted_date": "2026-12-05",
+    "checked_at": "2026-12-12",
+    "match_score": 0.62
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 6,
+  "tag": "similar_title_trap",
+  "truth": "needs_review",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://zeta.com/jobs/4",
+    "is_official": true,
+    "job_title": "SAP Security Consultant",
+    "is_open": true,
+    "posted_date": "2026-12-05",
+    "checked_at": "2026-12-12",
+    "match_score": 0.81
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 7,
+  "tag": "stale_google_index",
+  "truth": "contradicted",
+  "today": "2026-12-12",
+  "evidence": [
+   {
+    "url": "https://eta.com/jobs/5",
+    "is_official": true,
+    "job_title": "SAP Consultant",
+    "is_open": false,
+    "checked_at": "2026-12-12",
+    "match_score": 0.9
+   },
+   {
+    "url": "https://indeed.com/job/5",
+    "is_official": false,
+    "job_title": "SAP Consultant",
+    "is_open": true,
+    "checked_at": "2026-12-12",
+    "match_score": 0.9
+   }
+  ],
+  "role": "SAP Consultant"
+ },
+ {
+  "id": 8,
+  "tag": "no_evidence",
+  "truth": "needs_review",
+  "today": "2026-12-12",
+  "evidence": [],
+  "role": "SAP Consultant"
+ }
+]

@@ -1,0 +1,33 @@
+# Local stack: FastAPI backend + PostgreSQL.   Run:  docker compose up --build
+# Needs Docker Compose v2.24+ (for the optional env_file below).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: verifier
+      POSTGRES_PASSWORD: verifier
+      POSTGRES_DB: verifier
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U verifier -d verifier"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: .
+    env_file:
+      - path: .env        # SEARCH_API_KEY, GEMINI_API_KEY (optional file)
+        required: false
+    environment:
+      # Overrides any DATABASE_URL in .env so the API talks to the compose database.
+      DATABASE_URL: postgresql+psycopg://verifier:verifier@db:5432/verifier
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
